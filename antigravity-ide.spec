@@ -4,8 +4,8 @@
 %global _build_id_links none
 %global __requires_exclude libcurl.*CURL_OPENSSL
 
-%global package_version 2.8.0
-%global upstream_build 6733682917113856
+%global package_version 2.9.0
+%global upstream_build 4671306730438656
 
 Name:           antigravity-ide
 Version:        %{package_version}
@@ -101,5 +101,5 @@ install -Dpm0644 %{SOURCE20} %{buildroot}%{_datadir}/pixmaps/%{name}.png
 %{_datadir}/pixmaps/%{name}.png
 
 %changelog
-* Tue Nov 24 2026 n0va <n0va@example.com> - 2.8.0-1
-- Update to version 2.8.0
+* Wed Dec 02 2026 n0va <n0va@example.com> - 2.9.0-1
+- Update to version 2.9.0
