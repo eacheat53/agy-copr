@@ -1,14 +1,14 @@
 %global debug_package %{nil}
 
 Name:           antigravity-cli
-Version:        1.5.27
+Version:        1.5.28
 Release:        1%{?dist}
 Summary:        Google Antigravity CLI
 
 License:        Proprietary
 URL:            https://antigravity-cli-auto-updater-974169037036.us-central1.run.app
-Source0:        https://storage.googleapis.com/antigravity-public/antigravity-cli/1.5.27-6126849739325440/linux-x64/cli_linux_x64.tar.gz
-Source1:        https://storage.googleapis.com/antigravity-public/antigravity-cli/1.5.27-6126849739325440/linux-arm/cli_linux_arm64.tar.gz
+Source0:        https://storage.googleapis.com/antigravity-public/antigravity-cli/1.5.28-5974023193100288/linux-x64/cli_linux_x64.tar.gz
+Source1:        https://storage.googleapis.com/antigravity-public/antigravity-cli/1.5.28-5974023193100288/linux-arm/cli_linux_arm64.tar.gz
 Source2:        https://raw.githubusercontent.com/google-antigravity/antigravity-cli/main/CHANGELOG.md
 
 ExclusiveArch:  x86_64 aarch64
